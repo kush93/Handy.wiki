@@ -10,11 +10,11 @@ Major Classes in Package Presentation Layer:
  ...- uses EditText to capture the information for the note and the data is then passed to the textNoteBL.
 
 Major Classes in Package Business Layer:
-- PhotoNoteBL
+- PhotoNoteBL does two things:
 - (1) takes data from Persistence Layer to create ImageView and set a ClickableImageBL as the ImageView's tag, and
 - (2) feed the ImageView it created to PhotoNoteUI
-- ClickableImageBL
-- (1) this is set as a tag for all ImageViews used in PhotoNoteUI / PhotoNoteBL, 
+- ClickableImageBL does two things:
+- (1) this is set as a tag for all ImageViews used in PhotoNoteUI / PhotoNoteBL, and
 - (2) handles onClick() operation with performClick(), which changes the size of ImageView's onClick()
 - HandwritingBL handles the business logic methods from HandwritingView (changeColor, setErase for now) 
 // you should continue to add description for classes that you worked on ...
