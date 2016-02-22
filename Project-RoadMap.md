@@ -11,8 +11,7 @@ Major Classes in Package Presentation Layer:
 
 Major Classes in Package Business Layer:
 - PhotoNoteBL
-.... - takes data from Persistence Layer to create ImageView and set a ClickableImageBL as the ImageView's tag
-.... - feed the ImageView it created to PhotoNoteUI
+.... - (1) takes data from Persistence Layer to create ImageView and set a ClickableImageBL as the ImageView's tag, and (2) feed the ImageView it created to PhotoNoteUI
 - ClickableImageBL
 .... - this is set as a tag for all ImageViews used in PhotoNoteUI / PhotoNoteBL
 .... - handles onClick() operation with performClick(), which changes the size of an
