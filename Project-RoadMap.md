@@ -6,7 +6,8 @@ Major Classes in Package Presentation Layer:
 .... - displays ImageViews that are created by PhotoNoteBL
 - HandWritingUI represents the UI of HandWriting. Handles creation of HandWritingView and its buttons.
 - HandWritingView handles the View of the Handwriting implementation. Depends on HandWritingBL for logic.
-- NoteTake represents the UI of TextNote.
+- NoteTakerUI represents the UI of TextNote
+ ...- uses EditText to capture the information for the note and the data is then passed to the textNoteBL.
 
 Major Classes in Package Business Layer:
 - PhotoNoteBL
@@ -17,7 +18,11 @@ Major Classes in Package Business Layer:
 .... - handles onClick() operation with performClick(), which changes the size of an
 - HandwritingBL handles the business logic methods from HandwritingView (changeColor, setErase for now) 
 // you should continue to add description for classes that you worked on ...
+- textNoteBL 
+... - takes data from noteTakerUI and uses it to create note objects.
+
+
 
 Major Classes in Package Persistence Layer:
 - TextNotePL
-// you should continue to add description for classes that you worked on ...
+... - implements the dataBase interface and uses the add() to add data to the ArrayList of type Note.
