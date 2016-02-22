@@ -5,6 +5,7 @@ Major Classes in Package Presentation Layer:
 - PhotoNoteUI represents the UI of PhotoNote.
 .... - displays ImageViews that are created by PhotoNoteBL
 - HandWritingUI represents the UI of HandWriting.
+- HandWritingView handles the View of the Handwriting implementation. Depends on HandWritingBL for logic.
 - NoteTake represents the UI of TextNote.
 
 Major Classes in Package Business Layer:
@@ -13,7 +14,8 @@ Major Classes in Package Business Layer:
 .... - feed the ImageView it created to PhotoNoteUI
 - ClickableImageBL
 .... - this is set as a tag for all ImageViews used in PhotoNoteUI / PhotoNoteBL
-.... - handles onClick() operation with performClick(), which changes the size of an 
+.... - handles onClick() operation with performClick(), which changes the size of an
+- HandwritingBL handles the business logic methods from HandwritingView (changeColor, setErase for now) 
 // you should continue to add description for classes that you worked on ...
 
 Major Classes in Package Persistence Layer:
