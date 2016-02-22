@@ -4,7 +4,7 @@ presentationLayer has all the classes related to the user interface likes button
 Major Classes in Package Presentation Layer:
 - PhotoNoteUI represents the UI of PhotoNote.
 .... - displays ImageViews that are created by PhotoNoteBL
-- HandWritingUI represents the UI of HandWriting.
+- HandWritingUI represents the UI of HandWriting. Handles creation of HandWritingView and its buttons.
 - HandWritingView handles the View of the Handwriting implementation. Depends on HandWritingBL for logic.
 - NoteTake represents the UI of TextNote.
 
