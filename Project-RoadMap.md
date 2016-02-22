@@ -26,3 +26,6 @@ Major Classes in Package Business Layer:
 Major Classes in Package Persistence Layer:
 - TextNotePL
 ... - implements the dataBase interface and uses the add() to add data to the ArrayList of type Note.
+
+Domain package
+consist of Note class which consist variable to store information of type textNote
