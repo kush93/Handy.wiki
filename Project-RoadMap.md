@@ -1,12 +1,21 @@
-As per our discussions
-I was supposed to do the part for textNote, Matthias was supposed to do Photo Note feature (writing notes with taking a new photo & import existing photo / images), Ian was supposed to do the handwriting feature, Kushal was supposed to do the main page activity whereas Rahul & Kushal were supposed to do testing on the textNote feature.
-
 The project is divided into three packages which includes presentationLayer, businessLayer & persistenceLayer.
-presentationLayer has all the classes related to the user interface likes buttons, textviews,etc. whereas the businessLayer includes methods for carrying out operations related to each individual feature. And only the textNote feature is using the persistenceLayer as only this feature for the time being is interacting with dataBase which is an ArrayList of type Note. The dataBase interface includes an add() which is implemented by the textNotePL class.
+presentationLayer has all the classes related to the user interface likes buttons, textviews, etc., whereas the businessLayer includes classes that handles operations related to each individual feature. And only the textNote feature is using the persistenceLayer as only this feature for the time being is interacting with dataBase which is an ArrayList of type Note. The dataBase interface includes an add() which is implemented by the textNotePL class.
 
+Major Classes in Package Presentation Layer:
+- PhotoNoteUI represents the UI of PhotoNote.
+.... - displays ImageViews that are created by PhotoNoteBL
+- HandWritingUI represents the UI of HandWriting.
+- NoteTake represents the UI of TextNote.
 
+Major Classes in Package Business Layer:
+- PhotoNoteBL
+.... - takes data from Persistence Layer to create ImageView and set a ClickableImageBL as the ImageView's tag
+.... - feed the ImageView it created to PhotoNoteUI
+- ClickableImageBL
+.... - this is set as a tag for all ImageViews used in PhotoNoteUI / PhotoNoteBL
+.... - handles onClick() operation with performClick(), which changes the size of an 
+// you should continue to add description for classes that you worked on ...
 
-
-
-
-
+Major Classes in Package Persistence Layer:
+- TextNotePL
+// you should continue to add description for classes that you worked on ...
