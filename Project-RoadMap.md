@@ -28,4 +28,4 @@ Major Classes in Package Persistence Layer:
 ... - implements the dataBase interface and uses the add() to add data to the ArrayList of type Note.
 
 Domain package
-consist of Note class which consist variable to store information of type textNote
+consist of Note class which consists of variable to store information of type textNote
