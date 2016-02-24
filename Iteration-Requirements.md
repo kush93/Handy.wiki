@@ -17,3 +17,8 @@ Itr3:
 + 3 functions
 + Unit Test with Stub DB for the new 3 functions
 + Acceptance Test
+
+Note:
+Stub DB is still required after DB is implemented because:
+- Unit Testing is required for new functions added in each iteration (itr2, itr3), and
+- Stub DB is required for each Unit Testing.
