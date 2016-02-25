@@ -71,8 +71,8 @@ List view
 
 -> to open notes // with some more details
 
-	-> 1) Contents
+	1. Contents
 
-	-> 2) Images for photo / handwriting as thumbnail 
+	2. Images for photo / handwriting as thumbnail 
 
-	-> 3) Dates created
+	3. Dates created
