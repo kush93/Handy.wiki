@@ -17,9 +17,9 @@ ListView on the main page (shows some contents of the notes)
 1. click -> open the note
 2. within the note: 
 
-... 1. changes -> save -> the ListView will reflect the changes
+	- 1. changes -> save -> the ListView will reflect the changes
 
-... 2. delete -> ListView will no longer show the note and delete from DB
+	- 2. delete -> ListView will no longer show the note and delete from DB
 
 Deleting from DB will be to use a function to delete the note provided by DB
 
