@@ -26,21 +26,34 @@ Deleting from DB will be to use a function to delete the note provided by DB
 Note - I would probably not have time to work on save feature of Photo Note in this itr as the ListView will be quite complex
 
 Ian:
+
 1. Handwriting Saving Function
+
 2. Get Bitmap to use as background
+
 3. Add more functionalities to HandWriting (brush types, etc)
 
+
 Rahul:
+
 1. PDF Viewer
+
 2. PDF Highlight on Texts
 
+
 Kushal:
+
 1. DB with Rishabh + Saving Images (will take care of save feature for Photo Note)
+
 2. More Test Cases
+
 3. not urgent // UI “+ buttons” for everything to pop up 
 
+
 Rishabh:
+
 1. DB
+
 2. Improving Text Note (fonts / colour) 
 
 ---
