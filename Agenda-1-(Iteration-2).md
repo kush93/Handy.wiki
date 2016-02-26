@@ -56,6 +56,11 @@ Rishabh:
 
 2. Improving Text Note (fonts / colour) 
 
+Hadi:
+
+1. implement the checklist feature
+2. save it to the DB.
+
 ---
 
 <dl>
